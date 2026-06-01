@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #000000;
+  --navy: #14213d;
+  --navy-deep: #0b1428;
+  --orange: #fca311;
+  --cloud: #e5e5e5;
+  --paper: #ffffff;
+  --muted: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--navy);
+  background: #f8fafc;
+  font-family: Arial, Helvetica, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.tech-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.dot-grid {
+  background-image: radial-gradient(rgba(20, 33, 61, 0.16) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.card-shadow {
+  box-shadow: 0 18px 50px rgba(20, 33, 61, 0.08);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.resource-content h2 {
+  color: var(--navy);
+  font-size: 1.35rem;
+  font-weight: 900;
+}
+
+.resource-content p,
+.resource-content li {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.resource-content p,
+.resource-content ul {
+  margin-top: 0.75rem;
+}
+
+.resource-content ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
