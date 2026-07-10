@@ -10,7 +10,9 @@ interface OfferCardProps {
 
 export function OfferCard({ code, eyebrow, title, description, href }: Readonly<OfferCardProps>) {
   return (
-    <article className="card-shadow group flex min-h-72 flex-col rounded-2xl border border-slate-100 bg-white p-6 transition hover:-translate-y-1 hover:border-[#FCA311]/60">
+    <article className="card-shadow group relative flex min-h-72 overflow-hidden rounded-2xl border border-slate-100 bg-white p-6 transition duration-300 hover:-translate-y-2 hover:border-[#FCA311]/60 hover:shadow-2xl hover:shadow-[#14213D]/12">
+      <span className="absolute -right-10 -top-10 h-28 w-28 rounded-full bg-[#FCA311]/10 transition group-hover:scale-125" />
+      <div className="relative flex w-full flex-col">
       <div className="flex items-center justify-between">
         <span className="font-mono text-xs font-bold text-[#FCA311]">{code}</span>
         <span className="h-px w-12 bg-slate-200 transition group-hover:bg-[#FCA311]" />
@@ -21,6 +23,7 @@ export function OfferCard({ code, eyebrow, title, description, href }: Readonly<
       <Link className="mt-6 text-sm font-bold text-[#14213D] transition hover:text-[#FCA311]" href={href}>
         Découvrir <span aria-hidden="true">→</span>
       </Link>
+      </div>
     </article>
   );
 }

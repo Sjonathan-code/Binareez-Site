@@ -5,8 +5,9 @@ export const navigation = [
   { label: "Service", href: "/service" },
   { label: "Teeket", href: "/teeket" },
   { label: "Ressources", href: "/ressources" },
-  { label: "Contact", href: "/contact" },
 ];
+
+export const footerNavigation = [...navigation, { label: "Contact", href: "/contact" }];
 
 export const legalNavigation = [
   { label: "Mentions légales", href: "/mentions-legales" },
@@ -17,6 +18,8 @@ export const siteIdentity = {
   brand: "BINAREEZ",
   contactEmail: "contact@binareez.fr",
   contactEmailIsProvisional: true,
+  contactPhone: "0661904053",
+  contactPhoneInternational: "33661904053",
   businessStatus: "À compléter avant publication publique",
   ownerName: "À compléter avant publication publique",
   address: "129 rue du Moulin, 60310 Évricourt",

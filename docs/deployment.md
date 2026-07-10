@@ -21,7 +21,7 @@ Le réglage `trailingSlash: true` génère un dossier avec un fichier `index.htm
 
 ## Formulaire de contact
 
-Le formulaire prépare un email avec `mailto:` et ouvre le logiciel de messagerie du visiteur. Aucun backend n’est requis et aucune donnée n’est enregistrée par le site.
+Le formulaire prépare un message complet côté navigateur et propose l’envoi par WhatsApp, SMS ou email. Aucun backend n’est requis et aucune donnée n’est enregistrée par le site.
 
 Avant publication publique, confirmer ou remplacer l’adresse provisoire `contact@binareez.fr` dans `lib/site.ts`.
 

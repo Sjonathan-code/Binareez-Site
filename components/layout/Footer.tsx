@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { legalNavigation, navigation, siteIdentity } from "@/lib/site";
+import { footerNavigation, legalNavigation, siteIdentity } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -26,7 +26,7 @@ export function Footer() {
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FCA311]">Navigation</p>
           <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-3 text-sm text-slate-300">
-            {navigation.map((item) => (
+            {footerNavigation.map((item) => (
               <li key={item.href}>
                 <Link className="transition hover:text-white" href={item.href}>
                   {item.label}
@@ -39,12 +39,20 @@ export function Footer() {
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FCA311]">Contact</p>
           <a
             className="mt-4 block text-sm text-slate-300 transition hover:text-white"
+            href={`https://wa.me/${siteIdentity.contactPhoneInternational}`}
+          >
+            WhatsApp : {siteIdentity.contactPhone}
+          </a>
+          <a
+            className="mt-2 block text-sm text-slate-300 transition hover:text-white"
             href={`mailto:${siteIdentity.contactEmail}`}
           >
             {siteIdentity.contactEmail}
           </a>
           {siteIdentity.contactEmailIsProvisional ? (
-            <p className="mt-2 text-xs leading-5 text-amber-300">Adresse provisoire à confirmer.</p>
+            <p className="mt-2 text-xs leading-5 text-amber-300">
+              Canal de contact en cours de finalisation.
+            </p>
           ) : null}
           <p className="mt-3 text-xs leading-5 text-slate-400">{siteIdentity.address}</p>
         </div>

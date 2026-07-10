@@ -22,9 +22,9 @@ export default function PrivacyPolicyPage() {
           <section>
             <h2 className="text-xl font-black text-[#14213D]">Formulaire de contact</h2>
             <p className="mt-3">
-              Le formulaire présent sur ce site prépare un email dans votre logiciel de messagerie.
-              Aucune donnée n’est enregistrée par le site et aucun message n’est envoyé
-              automatiquement. Vous choisissez d’envoyer ou non l’email depuis votre logiciel.
+              Le formulaire présent sur ce site prépare un message dans votre navigateur et propose
+              ensuite WhatsApp, SMS ou email. Aucune donnée n’est enregistrée par le site et aucun
+              message n’est envoyé automatiquement. Vous choisissez d’envoyer ou non le message.
             </p>
           </section>
           <section>

@@ -20,7 +20,7 @@ Les listes de navigation, offres et services sont regroupées dans `lib/site.ts`
 
 ### Formulaire de contact
 
-Le formulaire prépare un email avec `mailto:` dans le logiciel de messagerie du visiteur. Cette solution ne dépend d’aucun backend et reste compatible avec l’export statique. Le visiteur relit et envoie lui-même son message.
+Le formulaire prépare un message complet côté navigateur. WhatsApp est proposé en priorité, puis SMS et email en secours. Cette solution ne dépend d’aucun backend et reste compatible avec l’export statique. Le visiteur relit et envoie lui-même son message.
 
 L’adresse est centralisée dans `lib/site.ts`. La valeur `contact@binareez.fr` est provisoire et doit être confirmée ou remplacée avant publication publique.
 

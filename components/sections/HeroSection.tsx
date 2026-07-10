@@ -2,9 +2,10 @@ import { Button } from "@/components/ui/Button";
 
 export function HeroSection() {
   return (
-    <section className="tech-grid overflow-hidden bg-[#14213D] px-5 py-20 text-white sm:px-8 lg:py-28">
+    <section className="tech-grid relative overflow-hidden bg-[#14213D] px-5 py-20 text-white sm:px-8 lg:py-28">
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(252,163,17,0.18),transparent_28%),radial-gradient(circle_at_80%_0%,rgba(255,255,255,0.12),transparent_24%)]" />
       <div className="mx-auto grid max-w-6xl gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
-        <div>
+        <div className="relative animate-rise">
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#FCA311]">
             Automatiser. Diagnostiquer. Simplifier.
           </p>
@@ -22,9 +23,9 @@ export function HeroSection() {
             </Button>
           </div>
         </div>
-        <div className="relative mx-auto w-full max-w-md">
-          <div className="absolute -inset-8 rounded-full bg-[#FCA311]/20 blur-3xl" />
-          <div className="relative rounded-3xl border border-white/15 bg-[#0B1428]/90 p-6 shadow-2xl">
+        <div className="relative mx-auto w-full max-w-md animate-rise-delay">
+          <div className="absolute -inset-8 rounded-full bg-[#FCA311]/20 blur-3xl pulse-glow" />
+          <div className="relative rounded-3xl border border-white/15 bg-[#0B1428]/90 p-6 shadow-2xl transition duration-300 hover:-translate-y-2 hover:border-[#FCA311]/40">
             <div className="flex items-center gap-2 border-b border-white/10 pb-4">
               <span className="h-2.5 w-2.5 rounded-full bg-[#FCA311]" />
               <span className="h-2.5 w-2.5 rounded-full bg-white/30" />

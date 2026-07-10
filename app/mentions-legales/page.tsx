@@ -14,7 +14,7 @@ const legalSections = [
   ["Statut juridique", siteIdentity.businessStatus],
   ["Responsable de publication", siteIdentity.publicationDirector],
   ["Adresse", siteIdentity.address],
-  ["Téléphone", siteIdentity.phone],
+  ["Téléphone", siteIdentity.contactPhone],
   ["Email", siteIdentity.contactEmail],
   ["Hébergeur", `${siteIdentity.hostName} — ${siteIdentity.hostAddress}`],
 ];
